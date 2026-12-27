@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lakshay Yadav — Software Engineer</title>
+  <meta name="description" content="Lakshay Yadav — Software Engineer pursuing B.Tech in Computer Science &amp; AI at Newton School of Technology (Rishihood University). Full-stack web applications, browser extensions, and real-time systems.">
+  <meta property="og:title" content="Lakshay Yadav — Software Engineer">
+  <meta property="og:description" content="Portfolio of Lakshay Yadav. Projects include Karyaply, CollegeAdda, Car Rental, and Hotel Management. Open to Full-Time Software Engineer roles.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Default to clean light editorial theme; honor explicit user toggle preference
+    (function () {
+      try {
+        if (localStorage.getItem("ly-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">LY</span>
+        <span>Lakshay Yadav</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cmd-trigger" id="cmdTrigger" type="button" aria-label="Open quick jump menu">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span>Quick Jump</span>
+          <span class="kbd">Ctrl K</span>
+        </button>
+
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Toggle light/dark theme">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none;">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn mobile-menu-btn" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-line">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Full-Time Roles &middot; Sonipat, India</span>
+          </div>
+
+          <h1 class="hero-title">Lakshay Yadav</h1>
+          <span class="hero-accent-bar" aria-hidden="true"></span>
+          <p class="hero-role">Software Engineer <span>&mdash; B.Tech CS &amp; AI</span></p>
+
+          <p class="hero-summary">
+            I design and ship full-stack web apps, Chrome extensions, and real-time platforms end to end&mdash;from database schemas and REST APIs to clean, responsive interfaces. Currently studying at Newton School of Technology (Rishihood University).
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore Projects</a>
+            <a class="btn btn-secondary" href="mailto:lakshayyadav288@gmail.com">Email Me</a>
+            <button class="btn btn-ghost copy-email-btn" type="button" data-email="lakshayyadav288@gmail.com">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>Copy Email</span>
+            </button>
+          </div>
+
+          <div class="hero-links" aria-label="External profiles">
+            <a class="social-pill" href="https://github.com/Lakshayx07" target="_blank" rel="noopener noreferrer">
+              GitHub <span>@Lakshayx07</span>
+            </a>
+            <a class="social-pill" href="https://leetcode.com/u/hJdtmoUApK/" target="_blank" rel="noopener noreferrer">
+              LeetCode &nearr;
+            </a>
+            <a class="social-pill" href="https://www.codechef.com/users/lakshay_x01" target="_blank" rel="noopener noreferrer">
+              CodeChef &nearr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Recruiter Inspector Card -->
+        <aside class="inspector-card" aria-label="Candidate quick inspector">
+          <div class="inspector-chrome">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="inspector-path">candidate-brief.json</span>
+          </div>
+
+          <div class="inspector-tabs" role="tablist" aria-label="Candidate overview tabs">
+            <button class="inspector-tab active" type="button" role="tab" aria-selected="true" aria-controls="panel-overview" id="tab-overview">Overview</button>
+            <button class="inspector-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-builds" id="tab-builds">Top Builds</button>
+            <button class="inspector-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-json" id="tab-json">Profile JSON</button>
+          </div>
+
+          <div class="inspector-body">
+            <!-- Tab 1: Overview -->
+            <div class="inspector-panel" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview">
+              <div class="kv-list">
+                <div class="kv-row">
+                  <span class="kv-key">role</span>
+                  <span class="kv-val">Software Engineer (Full-Time)</span>
+                </div>
+                <div class="kv-row">
+                  <span class="kv-key">degree</span>
+                  <span class="kv-val">B.Tech CS &amp; AI (2024&ndash;2028)</span>
+                </div>
+                <div class="kv-row">
+                  <span class="kv-key">university</span>
+                  <span class="kv-val">NST &middot; Rishihood University</span>
+                </div>
+                <div class="kv-row">
+                  <span class="kv-key">focus</span>
+                  <span class="kv-val">Full-Stack, Extensions, Real-Time</span>
+                </div>
+                <div class="kv-row">
+                  <span class="kv-key">leadership</span>
+                  <span class="kv-val">Project Lead &middot; CollegeAdda</span>
+                </div>
+                <div class="kv-row">
+                  <span class="kv-key">location</span>
+                  <span class="kv-val">Sonipat, Haryana, India</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 2: Top Builds -->
+            <div class="inspector-panel" id="panel-builds" role="tabpanel" aria-labelledby="tab-builds" hidden>
+              <div class="inspector-builds">
+                <a class="build-row" href="#proj-karyaply">
+                  <div>
+                    <span class="build-name">Karyaply</span>
+                    <span class="build-meta">Web Workspace &middot; Chrome MV3 &middot; SQLite</span>
+                  </div>
+                  <span class="build-tag">Flagship</span>
+                </a>
+                <a class="build-row" href="#proj-collegeadda">
+                  <div>
+                    <span class="build-name">CollegeAdda</span>
+                    <span class="build-meta">React &middot; Socket.io &middot; MongoDB Atlas</span>
+                  </div>
+                  <span class="build-tag">Lead</span>
+                </a>
+                <a class="build-row" href="#proj-carrental">
+                  <div>
+                    <span class="build-name">Car Rental</span>
+                    <span class="build-meta">React 19 &middot; React Router 7</span>
+                  </div>
+                  <span class="build-tag">Frontend</span>
+                </a>
+                <a class="build-row" href="#proj-hotel">
+                  <div>
+                    <span class="build-name">Hotel Management</span>
+                    <span class="build-meta">React 19 &middot; Vite &middot; Tailwind v4</span>
+                  </div>
+                  <span class="build-tag">Capstone</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Tab 3: Raw JSON -->
+            <div class="inspector-panel" id="panel-json" role="tabpanel" aria-labelledby="tab-json" hidden>
+              <pre class="code-preview"><code>{
+  <span class="code-key">"name"</span>: <span class="code-str">"Lakshay Yadav"</span>,
+  <span class="code-key">"targetRole"</span>: <span class="code-str">"Software Engineer"</span>,
+  <span class="code-key">"availability"</span>: <span class="code-str">"Full-Time Roles"</span>,
+  <span class="code-key">"languages"</span>: [<span class="code-str">"TypeScript"</span>, <span class="code-str">"JavaScript"</span>, <span class="code-str">"Python"</span>],
+  <span class="code-key">"stack"</span>: [<span class="code-str">"React"</span>, <span class="code-str">"Node.js"</span>, <span class="code-str">"Express"</span>, <span class="code-str">"MongoDB"</span>],
+  <span class="code-key">"featuredProjects"</span>: <span class="code-num">4</span>,
+  <span class="code-key">"systemsLab"</span>: <span class="code-str">"dnsmasq + nginx + TLS"</span>,
+  <span class="code-key">"email"</span>: <span class="code-str">"lakshayyadav288@gmail.com"</span>
+}</code></pre>
+            </div>
+          </div>
+
+          <div class="inspector-footer">
+            <span>github.com/Lakshayx07</span>
+            <strong>&#9679; Verified Repositories</strong>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Glance Band -->
+    <div class="glance-band">
+      <div class="container glance-grid">
+        <div class="glance-item">
+          <span class="glance-label">Target Role</span>
+          <span class="glance-value">Software Engineer (Full-Time)</span>
+        </div>
+        <div class="glance-item">
+          <span class="glance-label">Primary Stack</span>
+          <span class="glance-value">TypeScript, React, Node.js, Python</span>
+        </div>
+        <div class="glance-item">
+          <span class="glance-label">Flagship Engineering</span>
+          <span class="glance-value">Karyaply (Web + MV3 Extension)</span>
+        </div>
+        <div class="glance-item">
+          <span class="glance-label">Leadership &amp; Discipline</span>
+          <span class="glance-value">Project Lead &middot; NCC &lsquo;A&rsquo; Cadet</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Selected Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Engineering Portfolio</span>
+            <h2 class="section-title">Selected Projects</h2>
+            <p class="section-subtitle">
+              Real builds ordered by technical depth&mdash;pairing clear user problems with architecture diagrams and trade-off notes.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" type="button" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
+            <button class="filter-btn" type="button" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+            <button class="filter-btn" type="button" data-filter="systems" role="tab" aria-selected="false">Systems</button>
+          </div>
+        </div>
+
+        <div class="projects-stack">
+          <!-- 1. Karyaply -->
+          <article class="project-card reveal" id="proj-karyaply" data-category="fullstack">
+            <div class="project-split">
+              <div class="project-content">
+                <div class="project-kicker">
+                  <span class="badge badge-blue">Flagship</span>
+                  <span>Web Workspace &middot; Chrome Extension (MV3)</span>
+                </div>
+                <h3 class="project-title">Karyaply</h3>
+                <p class="project-one-liner">
+                  Hybrid job application platform for managing resumes, ATS checks, application tracking, and 1-click portal autofill.
+                </p>
+
+                <div class="project-narrative">
+                  <div class="narrative-item">
+                    <strong>Problem</strong>
+                    <p>Candidates re-type identical details on Workday, Greenhouse, Lever, LinkedIn, and Internshala. Regular web apps cannot autofill external sites due to the browser Same-Origin Policy.</p>
+                  </div>
+                  <div class="narrative-item">
+                    <strong>Solution</strong>
+                    <p>Split the product into a React/TypeScript workspace (Resume Studio, ATS Analyzer, Kanban Tracker), a Manifest V3 extension for DOM autofill with Undo, and a JWT-authenticated Express + SQLite sync server.</p>
+                  </div>
+                </div>
+
+                <div class="project-cta-row">
+                  <a class="btn btn-primary btn-sm" href="https://karyaply.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo &nearr;</a>
+                  <a class="btn btn-secondary btn-sm" href="https://github.com/Lakshayx07/karyaply" target="_blank" rel="noopener noreferrer">Source Code</a>
+                </div>
+              </div>
+
+              <!-- Bespoke Product Mockup -->
+              <div class="mockup-stage stage-blue" aria-hidden="true">
+                <div class="mini-window">
+                  <div class="mini-bar">
+                    <div class="mini-dots"><span></span><span></span><span></span></div>
+                    <div class="mini-url">karyaply.vercel.app/#app</div>
+                  </div>
+                  <div class="kp-body">
+                    <div class="kp-sidebar">
+                      <div class="kp-brand">Karyaply</div>
+                      <div class="kp-nav-item">Overview</div>
+                      <div class="kp-nav-item">Resume</div>
+                      <div class="kp-nav-item active">Tracker</div>
+                      <div class="kp-nav-item">ATS Check</div>
+                      <div class="kp-nav-item">Sync</div>
+                    </div>
+                    <div class="kp-main">
+                      <div class="kp-header">
+                        <strong>Application Tracker</strong>
+                        <span class="kp-chip">MV3 Connected</span>
+                      </div>
+                      <div class="kp-kanban">
+                        <div class="kp-col">
+                          <span class="kp-col-title">Applied</span>
+                          <div class="kp-tile">SDE Role<span>Workday</span></div>
+                          <div class="kp-tile">Backend Intern<span>Greenhouse</span></div>
+                        </div>
+                        <div class="kp-col">
+                          <span class="kp-col-title">Interview</span>
+                          <div class="kp-tile">Full-Stack<span>Lever</span></div>
+                        </div>
+                        <div class="kp-col">
+                          <span class="kp-col-title">Saved</span>
+                          <div class="kp-tile">SWE Grad<span>LinkedIn</span></div>
+                        </div>
+                      </div>
+                      <div class="kp-ext-toast">
+                        <span><strong>&#10003;</strong> Autofilled 12 fields safely</span>
+                        <span class="kp-ext-pill">Undo</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Protocol-Labeled Architecture -->
+            <div class="arch-strip" aria-label="Karyaply system architecture">
+              <div class="arch-diagram">
+                <div class="arch-node">
+                  <span class="arch-node-title">Web Workspace</span>
+                  <span class="arch-node-sub">React &middot; TS &middot; Vite &middot; Tailwind</span>
+                </div>
+                <div class="arch-link"><span>&harr;</span><span>REST / JWT</span></div>
+                <div class="arch-node">
+                  <span class="arch-node-title">Sync API Server</span>
+                  <span class="arch-node-sub">Node &middot; Express &middot; SQLite (sql.js)</span>
+                </div>
+                <div class="arch-link"><span>&harr;</span><span>MV3 Runtime</span></div>
+                <div class="arch-node">
+                  <span class="arch-node-title">Browser Extension</span>
+                  <span class="arch-node-sub">DOM Autofill &middot; Review &amp; Undo</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>TypeScript</li>
+                <li>React</li>
+                <li>Vite</li>
+                <li>Tailwind CSS</li>
+                <li>Chrome MV3</li>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>SQLite</li>
+                <li>JWT</li>
+              </ul>
+              <button class="expand-btn" type="button" aria-expanded="false" aria-controls="notes-karyaply">
+                <span>Engineering notes</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </div>
+
+            <div class="project-drawer" id="notes-karyaply" hidden>
+              <div class="drawer-grid">
+                <div>
+                  <h4>Why a Hybrid Architecture?</h4>
+                  <p>
+                    Keeping resume editing and pipeline tracking on the web while scoping DOM access strictly to a companion Manifest V3 extension respects browser security boundaries rather than fighting them. Both surfaces sync through JWT endpoints with an offline fallback when the server is not running.
+                  </p>
+                </div>
+                <div>
+                  <h4>React/Vue-Safe DOM Injection</h4>
+                  <p>
+                    Controlled inputs ignore direct <span class="code-inline">value</span> mutation. The extension invokes native property setters and dispatches <span class="code-inline">input</span>, <span class="code-inline">change</span>, and <span class="code-inline">blur</span> events, supports fuzzy <span class="code-inline">&lt;select&gt;</span> matching, and keeps review-before-submit plus Undo enabled.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. CollegeAdda -->
+          <article class="project-card reveal" id="proj-collegeadda" data-category="fullstack">
+            <div class="project-split">
+              <div class="project-content">
+                <div class="project-kicker">
+                  <span class="badge badge-teal">Project Lead</span>
+                  <span>Full-Stack Real-Time Platform</span>
+                </div>
+                <h3 class="project-title">CollegeAdda</h3>
+                <p class="project-one-liner">
+                  A student social and study collaboration platform combining university feeds, real-time chat rooms, shared notes, and study groups.
+                </p>
+
+                <div class="project-narrative">
+                  <div class="narrative-item">
+                    <strong>Problem</strong>
+                    <p>Campus updates, peer networking, and exam resources are fragmented across unstructured chat threads, making study collaboration harder across classes and colleges.</p>
+                  </div>
+                  <div class="narrative-item">
+                    <strong>Solution</strong>
+                    <p>Built a unified MERN + Socket.io application with JWT-protected REST routes, live room messaging with presence and typing indicators, Cloudinary media uploads, and a dedicated Study Hub.</p>
+                  </div>
+                </div>
+
+                <div class="project-cta-row">
+                  <a class="btn btn-primary btn-sm" href="https://collage-adda.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo &nearr;</a>
+                  <a class="btn btn-secondary btn-sm" href="https://github.com/Lakshayx07/CollageAdda" target="_blank" rel="noopener noreferrer">Source Code</a>
+                </div>
+              </div>
+
+              <!-- Bespoke Product Mockup -->
+              <div class="mockup-stage stage-teal" aria-hidden="true">
+                <div class="mini-window">
+                  <div class="mini-bar">
+                    <div class="mini-dots"><span></span><span></span><span></span></div>
+                    <div class="mini-url">collage-adda.vercel.app</div>
+                  </div>
+                  <div class="ca-body">
+                    <div class="ca-feed">
+                      <div class="ca-head">
+                        <strong>CollegeAdda</strong>
+                        <span class="ca-online">&#9679; Live Room</span>
+                      </div>
+                      <div class="ca-post">
+                        <strong>DBMS Unit 3 Notes</strong>
+                        Uploaded concise ER diagram &amp; normalization flashcards to Study Hub.
+                        <div class="ca-post-actions">
+                          <span>&#9825; Like</span>
+                          <span>&#9998; Comment</span>
+                        </div>
+                      </div>
+                      <div class="ca-post">
+                        <strong>DSA Study Group</strong>
+                        Evening graph-traversal practice session starts at 7:00 PM.
+                        <div class="ca-post-actions">
+                          <span>/study</span>
+                          <span>/feed</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="ca-chat">
+                      <div class="ca-chat-title">Socket.io Chat</div>
+                      <div class="ca-msg">Shared the PDF notes in Study Hub.</div>
+                      <div class="ca-msg me">Got them, joining at 7!</div>
+                      <div class="ca-msg">Awesome &mdash; see you there.</div>
+                      <div class="ca-typing">typing indicator active&hellip;</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Protocol-Labeled Architecture -->
+            <div class="arch-strip" aria-label="CollegeAdda data flow">
+              <div class="arch-diagram">
+                <div class="arch-node">
+                  <span class="arch-node-title">React 18 Client</span>
+                  <span class="arch-node-sub">Vite &middot; Tailwind &middot; Socket.io-client</span>
+                </div>
+                <div class="arch-link"><span>&harr;</span><span>HTTPS + WS</span></div>
+                <div class="arch-node">
+                  <span class="arch-node-title">Express + Socket.io API</span>
+                  <span class="arch-node-sub">JWT Auth &middot; bcryptjs &middot; Multer</span>
+                </div>
+                <div class="arch-link"><span>&rarr;</span><span>Mongoose / SDK</span></div>
+                <div class="arch-node">
+                  <span class="arch-node-title">MongoDB &amp; Cloudinary</span>
+                  <span class="arch-node-sub">Atlas DB &middot; Media Storage</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>React 18</li>
+                <li>Vite</li>
+                <li>Tailwind CSS</li>
+                <li>Socket.io</li>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>MongoDB Atlas</li>
+                <li>Mongoose</li>
+                <li>Cloudinary</li>
+              </ul>
+              <button class="expand-btn" type="button" aria-expanded="false" aria-controls="notes-collegeadda">
+                <span>Engineering notes</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </div>
+
+            <div class="project-drawer" id="notes-collegeadda" hidden>
+              <div class="drawer-grid">
+                <div>
+                  <h4>REST API &amp; Data Models</h4>
+                  <p>
+                    Cleanly separated auth and post routes (<span class="code-inline">/api/auth/register</span>, <span class="code-inline">/api/auth/login</span>, <span class="code-inline">/api/posts</span>, <span class="code-inline">/api/posts/:id/like</span>, <span class="code-inline">/api/posts/:id/comment</span>, <span class="code-inline">/api/health</span>) backed by <span class="code-inline">User</span>, <span class="code-inline">Post</span>, and <span class="code-inline">Message</span> Mongoose schemas.
+                  </p>
+                </div>
+                <div>
+                  <h4>Real-Time Socket.io Events</h4>
+                  <p>
+                    Explicit bi-directional event contract: <span class="code-inline">user_online</span>, <span class="code-inline">join_room</span>, <span class="code-inline">send_message</span>, <span class="code-inline">receive_message</span>, <span class="code-inline">typing</span>, <span class="code-inline">user_typing</span>, and <span class="code-inline">online_users</span>.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Secondary Featured Projects (3 & 4) -->
+        <div class="secondary-grid">
+          <!-- 3. Car Rental -->
+          <article class="project-card secondary-card reveal" id="proj-carrental" data-category="frontend">
+            <div class="secondary-preview" aria-hidden="true">
+              <div class="mini-card-preview">
+                <div class="mcp-top">
+                  <span class="mcp-title">Car Rental &middot; Fleet Catalog</span>
+                  <span class="mcp-badge">Responsive UI</span>
+                </div>
+                <div class="mcp-bars">
+                  <div class="mcp-slot"><strong>Browse</strong>Listings</div>
+                  <div class="mcp-slot"><strong>Details</strong>Specs &amp; Rate</div>
+                  <div class="mcp-slot"><strong>Reserve</strong>Booking Flow</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="secondary-body">
+              <div class="secondary-top">
+                <div>
+                  <span class="project-kicker">Frontend Application</span>
+                  <h3 class="project-title">Car Rental</h3>
+                </div>
+                <div class="secondary-links">
+                  <a class="btn btn-ghost" href="https://car-rental-nu-silk.vercel.app" target="_blank" rel="noopener noreferrer">Live</a>
+                  <a class="btn btn-ghost" href="https://github.com/Lakshayx07/carRental" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+              </div>
+              <p class="project-one-liner">
+                Responsive vehicle browsing and booking interface built for mobile, tablet, and desktop screens.
+              </p>
+              <ul>
+                <li>Multi-view navigation via React Router 7 for exploring cars, rental details, and booking flows.</li>
+                <li>Modular React component structure focused on clear visual hierarchy and adaptable layouts.</li>
+              </ul>
+            </div>
+
+            <div class="project-footer">
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>React 19</li>
+                <li>React Router 7</li>
+                <li>JavaScript</li>
+                <li>CSS</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 4. Hotel Management -->
+          <article class="project-card secondary-card reveal" id="proj-hotel" data-category="frontend">
+            <div class="secondary-preview" aria-hidden="true">
+              <div class="mini-card-preview">
+                <div class="mcp-top">
+                  <span class="mcp-title">Hotel Management &middot; Capstone</span>
+                  <span class="mcp-badge">Vite + TW v4</span>
+                </div>
+                <div class="mcp-bars">
+                  <div class="mcp-slot"><strong>Explore</strong>Catalog View</div>
+                  <div class="mcp-slot"><strong>Routing</strong>React Router</div>
+                  <div class="mcp-slot"><strong>Motion</strong>Transitions</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="secondary-body">
+              <div class="secondary-top">
+                <div>
+                  <span class="project-kicker">Capstone &middot; Frontend</span>
+                  <h3 class="project-title">Hotel Management</h3>
+                </div>
+                <div class="secondary-links">
+                  <a class="btn btn-ghost" href="https://capstone-hotel-management.vercel.app" target="_blank" rel="noopener noreferrer">Live</a>
+                  <a class="btn btn-ghost" href="https://github.com/Lakshayx07/Capstone-Hotel-Management" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+              </div>
+              <p class="project-one-liner">
+                Multi-view React capstone emphasizing fast Vite bundling, clean navigation, and polished UI transitions.
+              </p>
+              <ul>
+                <li>Styled with Tailwind CSS v4 utility-first design for consistent responsive spacing and typography.</li>
+                <li>Pairs React Router 7 client-side routing with Framer Motion transitions across views.</li>
+              </ul>
+            </div>
+
+            <div class="project-footer">
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>React 19</li>
+                <li>Vite</li>
+                <li>Tailwind CSS v4</li>
+                <li>React Router 7</li>
+                <li>Framer Motion</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Subtle Systems Lab Strip -->
+        <div class="systems-strip reveal" data-category="systems">
+          <div class="systems-copy">
+            <span class="systems-kicker">Also on GitHub &middot; Systems &amp; Networking</span>
+            <h3>Private Network Service Platform</h3>
+            <p>
+              Configured a multi-machine lab using <span class="code-inline">dnsmasq</span> for internal DNS, <span class="code-inline">nginx</span> as a TLS reverse proxy and load balancer with custom CA certificates, and a stdlib-only Python REST backend with health-check and failure-demo scripts.
+            </p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://github.com/Lakshayx07/network" target="_blank" rel="noopener noreferrer">View Repo &nearr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills (Structured Bento Grid) -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Capabilities</span>
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">
+              Honest stack grouped by engineering layer&mdash;no arbitrary percentage bars.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-bento">
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </span>
+              <h3>Languages</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>JavaScript (ES6+)</li>
+              <li>TypeScript</li>
+              <li>Python</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+              </span>
+              <h3>Frontend &amp; Browser</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>React (18/19)</li>
+              <li>Next.js</li>
+              <li>Vite</li>
+              <li>Tailwind CSS</li>
+              <li>React Router</li>
+              <li>Framer Motion</li>
+              <li>Chrome MV3</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"></rect><rect x="2" y="14" width="20" height="8" rx="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+              </span>
+              <h3>Backend &amp; Real-Time</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>REST APIs</li>
+              <li>Socket.io</li>
+              <li>JWT Auth</li>
+              <li>Mongoose</li>
+              <li>Multer</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+              </span>
+              <h3>Databases &amp; Cloud</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>MongoDB Atlas</li>
+              <li>SQLite (sql.js)</li>
+              <li>Cloudinary</li>
+              <li>Vercel</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              </span>
+              <h3>Systems &amp; Tooling</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>Git &amp; GitHub</li>
+              <li>Nginx (TLS / LB)</li>
+              <li>dnsmasq</li>
+              <li>Same-Origin Policy</li>
+              <li>HTTP Fundamentals</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+              </span>
+              <h3>Data &amp; Analysis</h3>
+            </div>
+            <ul class="skill-pills">
+              <li>NumPy</li>
+              <li>Pandas</li>
+              <li>Matplotlib</li>
+              <li>Power BI</li>
+              <li>Tableau</li>
+              <li>Excel</li>
+            </ul>
+            <p class="skill-footnote">Secondary coursework experience (CS &amp; AI).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Leadership & Profiles -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Background</span>
+            <h2 class="section-title">Education &amp; Leadership</h2>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="panel-card reveal">
+            <h3 class="sub-heading">Academic Timeline</h3>
+            <div class="timeline">
+              <div class="timeline-item primary">
+                <div class="timeline-date">Aug 2024 &ndash; Jun 2028</div>
+                <h4 class="timeline-title">Newton School of Technology (Rishihood University)</h4>
+                <p class="timeline-sub">B.Tech / Bachelor of Engineering in Computer Science &amp; AI &middot; Sonipat, India</p>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">Jun 2023 &ndash; Apr 2024</div>
+                <h4 class="timeline-title">Rao Pahlad Singh Sr. Sec. School</h4>
+                <p class="timeline-sub">Intermediate (Class XII)</p>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">Jun 2021 &ndash; Mar 2022</div>
+                <h4 class="timeline-title">Yaduvanshi Shiksha Niketan</h4>
+                <p class="timeline-sub">Matriculation (Class X)</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-card reveal">
+            <h3 class="sub-heading">Leadership &amp; Activities</h3>
+            <ul class="clean-list">
+              <li>
+                <strong>Project Lead &mdash; CollegeAdda</strong>
+                Coordinated frontend, backend API, and real-time Socket.io chat modules for the student collaboration platform.
+              </li>
+              <li>
+                <strong>NCC &lsquo;A&rsquo; Certificate Cadet</strong>
+                National Cadet Corps training building discipline, teamwork, and ownership under pressure.
+              </li>
+              <li>
+                <strong>College Athletics</strong>
+                Active player across Basketball, Volleyball, and Badminton alongside CS &amp; AI coursework.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="profiles-grid">
+          <a class="profile-card reveal" href="https://github.com/Lakshayx07" target="_blank" rel="noopener noreferrer">
+            <div class="profile-card-top">
+              <span class="profile-name">GitHub</span>
+              <span class="profile-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <span class="profile-handle">@Lakshayx07</span>
+            <span class="profile-stat">Full-stack apps, Chrome MV3 extension, and networking lab repositories.</span>
+          </a>
+
+          <a class="profile-card reveal" href="https://leetcode.com/u/hJdtmoUApK/" target="_blank" rel="noopener noreferrer">
+            <div class="profile-card-top">
+              <span class="profile-name">LeetCode</span>
+              <span class="profile-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <span class="profile-handle">u/hJdtmoUApK</span>
+            <span class="profile-stat">Data structures, algorithms, and coding interview preparation.</span>
+          </a>
+
+          <a class="profile-card reveal" href="https://www.codechef.com/users/lakshay_x01" target="_blank" rel="noopener noreferrer">
+            <div class="profile-card-top">
+              <span class="profile-name">CodeChef</span>
+              <span class="profile-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <span class="profile-handle">@lakshay_x01</span>
+            <span class="profile-stat">Competitive programming practice and contest submissions.</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Band -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-banner reveal">
+          <div class="contact-copy">
+            <h2>Let&rsquo;s build something practical.</h2>
+            <p>
+              I am open to full-time Software Engineer roles. Reach out directly by email to discuss engineering opportunities or walk through any project architecture in detail.
+            </p>
+            <div class="contact-email-pill">
+              <span>lakshayyadav288@gmail.com</span>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:lakshayyadav288@gmail.com">Send Email</a>
+            <button class="btn btn-dark-secondary copy-email-btn" type="button" data-email="lakshayyadav288@gmail.com">Copy Address</button>
+            <button class="btn btn-dark-secondary" id="printResumeBtn" type="button">Print Snapshot</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year">2026</span> Lakshay Yadav &middot; Sonipat, India</span>
+      <div class="footer-links">
+        <a href="https://github.com/Lakshayx07" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://leetcode.com/u/hJdtmoUApK/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+        <a href="https://www.codechef.com/users/lakshay_x01" target="_blank" rel="noopener noreferrer">CodeChef</a>
+        <a href="mailto:lakshayyadav288@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick-Jump Command Palette (Ctrl+K / Cmd+K) -->
+  <div class="cmd-backdrop" id="cmdBackdrop" hidden>
+    <div class="cmd-dialog" role="dialog" aria-modal="true" aria-label="Quick navigation menu">
+      <div class="cmd-input-row">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="cmdInput" placeholder="Jump to section, copy email, open profile..." autocomplete="off">
+        <span class="kbd">ESC</span>
+      </div>
+      <ul class="cmd-list" id="cmdList">
+        <li><button type="button" data-action="jump" data-target="#projects"><span>View Selected Projects</span><span class="cmd-hint">Section</span></button></li>
+        <li><button type="button" data-action="jump" data-target="#proj-karyaply"><span>Karyaply (Flagship)</span><span class="cmd-hint">Project</span></button></li>
+        <li><button type="button" data-action="jump" data-target="#proj-collegeadda"><span>CollegeAdda</span><span class="cmd-hint">Project</span></button></li>
+        <li><button type="button" data-action="jump" data-target="#skills"><span>Technical Skills</span><span class="cmd-hint">Section</span></button></li>
+        <li><button type="button" data-action="jump" data-target="#education"><span>Education &amp; Leadership</span><span class="cmd-hint">Section</span></button></li>
+        <li><button type="button" data-action="copy-email"><span>Copy Email Address</span><span class="cmd-hint">Action</span></button></li>
+        <li><button type="button" data-action="external" data-target="https://github.com/Lakshayx07"><span>Open GitHub (@Lakshayx07)</span><span class="cmd-hint">External</span></button></li>
+        <li><button type="button" data-action="external" data-target="https://leetcode.com/u/hJdtmoUApK/"><span>Open LeetCode</span><span class="cmd-hint">External</span></button></li>
+        <li><button type="button" data-action="external" data-target="https://www.codechef.com/users/lakshay_x01"><span>Open CodeChef</span><span class="cmd-hint">External</span></button></li>
+        <li><button type="button" data-action="print"><span>Print One-Page Snapshot</span><span class="cmd-hint">PDF</span></button></li>
+        <li><button type="button" data-action="theme"><span>Toggle Light / Dark Theme</span><span class="cmd-hint">Theme</span></button></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
